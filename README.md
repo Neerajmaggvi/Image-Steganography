@@ -115,19 +115,21 @@ For example, the output file will be:
 recovered.txt
 ```
 
+
 ## Output Screenshots
 
 ### Encoding Successful
 
 The screenshot below demonstrates successful encoding of secret data into a BMP image.
 
-![Encoding Successful](screenshots/encoding-success.png)
+![Encoding Successful](screenshots/encoding-successful.png)
 
 ### Decoding Successful
 
 The screenshot below demonstrates successful extraction of the hidden secret data.
 
-![Decoding Successful](screenshots/decoding-success.png)
+![Decoding Successful](screenshots/decoding-successful.png)
+
 
 ## Learning Outcomes
 
